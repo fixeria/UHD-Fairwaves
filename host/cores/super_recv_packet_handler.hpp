@@ -27,6 +27,7 @@
 #include <uhd/utils/tasks.hpp>
 #include <uhd/utils/byteswap.hpp>
 #include <uhd/types/metadata.hpp>
+#include <uhd/types/device_addr.hpp>
 #include <uhd/transport/vrt_if_packet.hpp>
 #include <uhd/transport/zero_copy.hpp>
 #include <boost/dynamic_bitset.hpp>
@@ -785,6 +786,12 @@ public:
     ){
         // no action required
     }
+ 
+    uhd::device_addr_t get_stream_info([[maybe_unused]] const size_t chan = 0) const /*override*/
+    {
+        return uhd::device_addr_t();
+    }
+
 private:
     size_t _max_num_samps;
 };

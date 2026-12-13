@@ -32,6 +32,7 @@
 #else // THREAD_PRIORITY_HPP_DEPRECATED
 #  include <uhd/utils/thread_priority.hpp>
 #endif // THREAD_PRIORITY_HPP_DEPRECATED
+#include <boost/lexical_cast.hpp>
 
 //A reasonable number of frames for send/recv and async/sync
 static const size_t DEFAULT_NUM_FRAMES = 32;
